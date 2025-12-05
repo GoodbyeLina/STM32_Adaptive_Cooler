@@ -1,0 +1,1 @@
+stm32_adaptive_cooler\startup_stm32f407xx.o: startup_stm32f407xx.s
